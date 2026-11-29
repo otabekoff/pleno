@@ -71,7 +71,7 @@ pleno-doc = { workspace = true }
 pleno-dap = { workspace = true }
 pleno-value = { workspace = true }
 serde_json = { workspace = true }
-notify = "8"
+notify = "9"
 pleno-bytecode = { workspace = true }
 chrono = { workspace = true }
 
